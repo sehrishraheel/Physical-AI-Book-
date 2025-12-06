@@ -1,0 +1,26 @@
+{
+  "id": "physical-ai-book/chapter1/lesson3",
+  "title": "Lesson 3: Your First Physical AI Project",
+  "description": "Let's get hands-on! In this lesson, you will build your very first Physical AI project. We will follow a step-by-step guide to create a simple yet functional application, reinforcing the concepts you've learned.",
+  "source": "@site/docs/physical-ai-book/chapter1/lesson3.md",
+  "sourceDirName": "physical-ai-book/chapter1",
+  "slug": "/physical-ai-book/chapter1/lesson3",
+  "permalink": "/docs/physical-ai-book/chapter1/lesson3",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/physical-ai-book/chapter1/lesson3.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Lesson 3: Your First Physical AI Project"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 2: Setting up your Environment",
+    "permalink": "/docs/physical-ai-book/chapter1/lesson2"
+  },
+  "next": {
+    "title": "Tutorial Intro",
+    "permalink": "/docs/docusaurus-tutorial/intro"
+  }
+}

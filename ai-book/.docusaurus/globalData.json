@@ -1,0 +1,98 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "physical-ai-book/chapter1/lesson1",
+          "docs": [
+            {
+              "id": "docusaurus-tutorial/intro",
+              "path": "/docs/docusaurus-tutorial/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-basics/congratulations",
+              "path": "/docs/docusaurus-tutorial/tutorial-basics/congratulations",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-basics/create-a-blog-post",
+              "path": "/docs/docusaurus-tutorial/tutorial-basics/create-a-blog-post",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-basics/create-a-document",
+              "path": "/docs/docusaurus-tutorial/tutorial-basics/create-a-document",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-basics/create-a-page",
+              "path": "/docs/docusaurus-tutorial/tutorial-basics/create-a-page",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-basics/deploy-your-site",
+              "path": "/docs/docusaurus-tutorial/tutorial-basics/deploy-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-basics/markdown-features",
+              "path": "/docs/docusaurus-tutorial/tutorial-basics/markdown-features",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-extras/manage-docs-versions",
+              "path": "/docs/docusaurus-tutorial/tutorial-extras/manage-docs-versions",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "docusaurus-tutorial/tutorial-extras/translate-your-site",
+              "path": "/docs/docusaurus-tutorial/tutorial-extras/translate-your-site",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-book/chapter1/lesson1",
+              "path": "/docs/physical-ai-book/chapter1/lesson1",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-book/chapter1/lesson2",
+              "path": "/docs/physical-ai-book/chapter1/lesson2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-book/chapter1/lesson3",
+              "path": "/docs/physical-ai-book/chapter1/lesson3",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/tutorial---basics",
+              "path": "/docs/category/tutorial---basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/tutorial---extras",
+              "path": "/docs/category/tutorial---extras",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/physical-ai-book/chapter1/lesson1",
+                "label": "physical-ai-book/chapter1/lesson1"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

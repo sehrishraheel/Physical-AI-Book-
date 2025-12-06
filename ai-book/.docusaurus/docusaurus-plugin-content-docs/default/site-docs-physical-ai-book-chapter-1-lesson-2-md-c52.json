@@ -1,0 +1,26 @@
+{
+  "id": "physical-ai-book/chapter1/lesson2",
+  "title": "Lesson 2: Setting up your Environment",
+  "description": "Before you can build, you need the right tools. This lesson will walk you through the process of setting up your development environment, including installing the necessary software and libraries for our projects.",
+  "source": "@site/docs/physical-ai-book/chapter1/lesson2.md",
+  "sourceDirName": "physical-ai-book/chapter1",
+  "slug": "/physical-ai-book/chapter1/lesson2",
+  "permalink": "/docs/physical-ai-book/chapter1/lesson2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/physical-ai-book/chapter1/lesson2.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Lesson 2: Setting up your Environment"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 1: Introduction to Physical AI",
+    "permalink": "/docs/physical-ai-book/chapter1/lesson1"
+  },
+  "next": {
+    "title": "Lesson 3: Your First Physical AI Project",
+    "permalink": "/docs/physical-ai-book/chapter1/lesson3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "physical-ai-book/chapter1/lesson1",
+  "title": "Lesson 1: Introduction to Physical AI",
+  "description": "In this lesson, we will explore the exciting world of Physical AI. We'll define what Physical AI is, discuss its real-world applications, and understand the core components that make it work.",
+  "source": "@site/docs/physical-ai-book/chapter1/lesson1.md",
+  "sourceDirName": "physical-ai-book/chapter1",
+  "slug": "/physical-ai-book/chapter1/lesson1",
+  "permalink": "/docs/physical-ai-book/chapter1/lesson1",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/physical-ai-book/chapter1/lesson1.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Lesson 1: Introduction to Physical AI"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Lesson 2: Setting up your Environment",
+    "permalink": "/docs/physical-ai-book/chapter1/lesson2"
+  }
+}
