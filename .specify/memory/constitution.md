@@ -1,55 +1,94 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.0.0 -> 0.1.0
+Modified principles: None
+Added sections: Book Details, Book Structure & Content Generation, Output Formatting
+Removed sections: None
+Templates requiring updates:
+  - .specify/templates/plan-template.md ⚠ pending
+  - .specify/templates/spec-template.md ⚠ pending
+  - .specify/templates/tasks-template.md ⚠ pending
+  - .specify/templates/commands/*.md ⚠ pending
+Follow-up TODOs: None
+-->
+# Physical AI Book Constitution
+
+## Book Details
+
+**Book Name**: Physical AI: Hands-on Learning for Beginners to Intermediate
+**Version**: 0.1.0
+**Description**: A practical guide to Physical AI, focusing on hands-on exercises and real-world applications for beginners and intermediate learners using Docusaurus for documentation.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Hands-on Learning
+Every concept and theoretical explanation must be accompanied by practical, runnable code examples. The primary focus is on direct application and experimentation.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clarity and Accessibility
+Content must be clear, concise, and easily understood by beginners, while also providing depth for intermediate learners. Avoid jargon where possible, and explain it thoroughly when necessary.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Docusaurus-First Documentation
+All book content will be developed and structured to leverage Docusaurus features for navigation, search, and presentation. Markdown files should adhere to Docusaurus best practices.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Testability of Concepts
+Each lesson should include small, verifiable exercises or questions that allow learners to self-assess their understanding and confirm the functionality of their implementations.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Continuous Improvement
+The content, code, and structure should be open to continuous feedback and updates, ensuring accuracy, relevance, and a high-quality learning experience.
 
-### [PRINCIPLE_6_NAME]
+## Book Structure & Content Generation
 
+### Chapter 1: Introduction to Physical AI
+Description: Introduces the core concepts of Physical AI, its applications, and the tools/technologies used in the book.
+Example Prompts for Claude Code:
+- "Generate an introductory lesson on what Physical AI is, including a simple Python example of sensing and actuation."
+- "Create a quiz with 5 multiple-choice questions about the differences between traditional AI and Physical AI."
+- "Outline a lesson plan for setting up a basic physical AI development environment."
 
-[PRINCIPLE__DESCRIPTION]
+### Chapter 2: Sensing the Environment
+Description: Focuses on how physical AI systems gather data from their environment using various sensors.
+Example Prompts for Claude Code:
+- "Write a lesson on using a basic distance sensor with a microcontroller, including Arduino code."
+- "Provide a detailed explanation of sensor fusion concepts with a hands-on exercise combining temperature and humidity data."
+- "Generate a troubleshooting guide for common sensor reading issues."
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Chapter 3: Actuation and Control
+Description: Explores how physical AI systems interact with the real world through actuators and control mechanisms.
+Example Prompts for Claude Code:
+- "Create a lesson on controlling a servo motor based on sensor input, with Python code for a Raspberry Pi."
+- "Explain PID control in simple terms and provide a simulated example of its application in physical AI."
+- "Design an exercise for building a simple robotic arm controlled by user input."
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Chapter 4: Simple AI for Physical Systems
+Description: Introduces basic AI algorithms and machine learning techniques applied directly to physical systems.
+Example Prompts for Claude Code:
+- "Generate a lesson on implementing a basic decision tree for a physical sorting robot."
+- "Provide an introduction to reinforcement learning concepts with a simulated physical environment scenario."
+- "Create a code example for object detection using a simple camera and a physical response."
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Exercises and Projects
+Description: A collection of standalone exercises and mini-projects to reinforce learning and encourage practical application.
+Example Prompts for Claude Code:
+- "Generate a mini-project idea for building a smart plant watering system using the concepts from the book."
+- "Create a set of advanced challenges related to optimizing physical AI system performance."
+- "Design an exercise to integrate a new type of sensor into an existing project from the book."
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Advanced Topics
+Description: Delves into more complex and cutting-edge areas of Physical AI, suitable for those who have mastered the foundational concepts.
+Example Prompts for Claude Code:
+- "Outline a lesson on advanced robotics kinematics and inverse kinematics for multi-jointed arms."
+- "Write an introductory lesson on swarm robotics and collective intelligence in physical systems."
+- "Generate content explaining ethical considerations and safety protocols for deploying physical AI."
+
+## Output Formatting Options
+
+- **Markdown**: All content generated by Claude Code should be in GitHub-flavored Markdown.
+- **Colorful Code Blocks**: Code examples should use appropriate syntax highlighting for better readability.
+- **Tables**: Use Markdown tables for structured data, comparisons, or summaries where appropriate.
+- **Examples Included**: All theoretical explanations should be accompanied by relevant code examples or practical scenarios.
+- **Diagrams/Illustrations (Conceptual)**: Provide text-based descriptions or Mermaid.js/Graphviz syntax for diagrams where beneficial.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution supersedes all other project practices. Amendments require documentation, approval, and a migration plan for affected artifacts. All PRs/reviews must verify compliance with these principles. Complexity must be justified.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.1.0 | **Ratified**: 2025-12-06 | **Last Amended**: 2025-12-06
